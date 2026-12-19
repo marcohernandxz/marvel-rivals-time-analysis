@@ -1,0 +1,561 @@
+﻿datetime,season,competitive,won,points_change,total_points,current_rank,rank_up,kda_ratio,kills,deaths,assists,damage,blocked,healing,accuracy,mvp_or_svp,heroes_played,main_role,match_type,map,match_duration,bots,xbox_or_pc
+06/12/2025 6:58 PM,2.5,FALSE,TRUE,null,null,null,null,10,,,,,,,,FALSE,Luna,Strategist,Convergence,Hall of Djalia,10,TRUE,xbox
+06/12/2025 7:17 PM,2.5,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,CnD,Strategist,Convergence,Shin-Shibuya,8,FALSE,xbox
+06/12/2025 7:27 PM,2.5,TRUE,FALSE,0,3543,S1,FALSE,3,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,5,FALSE,xbox
+06/15/2025 7:16 PM,2.5,FALSE,TRUE,null,null,null,null,26,,,,,,,,FALSE,Luna,Strategist,Convergence,Central Park,10,FALSE,xbox
+06/16/2025 1:42 PM,2.5,FALSE,FALSE,null,null,null,null,0.67,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,4,FALSE,xbox
+06/16/2025 3:03 PM,2.5,FALSE,FALSE,null,null,null,null,2.8,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,8,FALSE,xbox
+06/16/2025 3:14 PM,2.5,FALSE,TRUE,null,null,null,null,14,,,,,,,,FALSE,"CnD,Luna",Strategist,Domination,Birnin T'Challa,6,FALSE,xbox
+06/16/2025 3:19 PM,2.5,FALSE,TRUE,null,null,null,null,5,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,10,FALSE,xbox
+06/16/2025 3:32 PM,2.5,FALSE,FALSE,null,null,null,null,1.12,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,10,FALSE,xbox
+06/16/2025 3:54 PM,2.5,FALSE,TRUE,null,null,null,null,11.33,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,10,TRUE,xbox
+06/16/2025 4:47 PM,2.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,4,FALSE,xbox
+06/16/2025 4:57 PM,2.5,FALSE,TRUE,null,null,null,null,1.5,,,,,,,,FALSE,"Peni,Namor",Tank,Convergence,Hall of Djalia,8,FALSE,xbox
+06/16/2025 5:21 PM,2.5,FALSE,FALSE,null,null,null,null,0.62,,,,,,,,FALSE,"Namor,Bucky",DPS,Convergence,Central Park,10,FALSE,xbox
+06/16/2025 5:35 PM,2.5,TRUE,TRUE,28,3572,S1,FALSE,17.5,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,9,FALSE,xbox
+06/16/2025 5:51 PM,2.5,TRUE,FALSE,-20,3553,S1,FALSE,8,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,11,FALSE,xbox
+06/16/2025 6:10 PM,2.5,TRUE,FALSE,-25,3529,S1,FALSE,2.45,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,16,FALSE,xbox
+06/16/2025 6:22 PM,2.5,TRUE,TRUE,35,3564,S1,FALSE,7.33,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,8,FALSE,xbox
+06/17/2025 7:20 PM,2.5,FALSE,TRUE,null,null,null,null,24,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,7,TRUE,xbox
+06/17/2025 7:42 PM,2.5,TRUE,TRUE,34,2599,S1,FALSE,6.11,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,17,FALSE,xbox
+06/19/2025 6:48 PM,2.5,FALSE,FALSE,null,null,null,null,10,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,8,TRUE,xbox
+06/19/2025 6:58 PM,2.5,FALSE,FALSE,null,null,null,null,1.5,,,,,,,,FALSE,"Namor,Luna",DPS,Convergence,Hall of Djalia,7,FALSE,xbox
+06/19/2025 7:11 PM,2.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,5,FALSE,xbox
+06/19/2025 7:22 PM,2.5,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,9,TRUE,xbox
+06/19/2025 10:22 PM,2.5,FALSE,FALSE,null,null,null,null,3.8,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,8,FALSE,xbox
+06/19/2025 10:34 PM,2.5,FALSE,TRUE,null,null,null,null,12.5,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,9,TRUE,xbox
+06/19/2025 10:40 PM,2.5,FALSE,TRUE,null,null,null,null,12,,,,,,,,FALSE,Luna,Strategist,Convoy,Arakko,9,FALSE,xbox
+06/21/2025 3:03 PM,2.5,FALSE,TRUE,null,null,null,null,44,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,5,TRUE,xbox
+06/21/2025 3:19 PM,2.5,TRUE,FALSE,-17,3583,S1,FALSE,3.5,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,9,FALSE,xbox
+06/21/2025 3:29 PM,2.5,TRUE,FALSE,-19,3565,S1,FALSE,5,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,6,FALSE,xbox
+06/21/2025 3:40 PM,2.5,TRUE,TRUE,29,3594,S1,FALSE,12.67,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,8,FALSE,xbox
+06/21/2025 4:00 PM,2.5,TRUE,TRUE,25,3620,G3,TRUE,3.2,,,,,,,,FALSE,Luna,Strategist,Domination,Hell's Heaven,12,FALSE,xbox
+06/21/2025 4:12 PM,2.5,TRUE,FALSE,0,3620,G3,FALSE,1.5,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,6,FALSE,xbox
+06/21/2025 4:26 PM,2.5,TRUE,FALSE,-17,3604,G3,FALSE,4,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,8,FALSE,xbox
+06/21/2025 4:39 PM,2.5,TRUE,FALSE,-17,3588,G3,FALSE,0.14,,,,,,,,FALSE,"Namor,Luna",DPS,Domination,Hell's Heaven,7,FALSE,xbox
+06/21/2025 5:00 PM,2.5,TRUE,FALSE,-13,3576,G3,FALSE,4.6,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,16,FALSE,xbox
+06/21/2025 5:16 PM,2.5,TRUE,FALSE,-26,3550,S1,FALSE,5.25,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,12,FALSE,xbox
+06/22/2025 2:59 PM,2.5,FALSE,TRUE,null,null,null,null,32,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,8,TRUE,xbox
+06/22/2025 3:16 PM,2.5,FALSE,TRUE,null,null,null,null,3.71,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,13,FALSE,xbox
+06/22/2025 3:29 PM,2.5,FALSE,TRUE,null,null,null,null,3.33,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,8,FALSE,xbox
+06/22/2025 3:48 PM,2.5,FALSE,TRUE,null,null,null,null,3,,,,,,,,FALSE,Luna,Strategist,Domination,Royal Palace,6,FALSE,xbox
+06/22/2025 4:00 PM,2.5,FALSE,TRUE,null,null,null,null,15.5,,,,,,,,FALSE,Luna,Strategist,Domination,Birnin T'Challa,8,FALSE,xbox
+06/22/2025 4:15 PM,2.5,FALSE,FALSE,null,null,null,null,2.4,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,7,FALSE,xbox
+06/22/2025 4:36 PM,2.5,FALSE,FALSE,null,null,null,null,5.5,,,,,,,,TRUE,Peni,Tank,Domination,Royal Palace,11,FALSE,xbox
+06/22/2025 4:47 PM,2.5,FALSE,TRUE,null,null,null,null,9.67,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,9,TRUE,xbox
+06/22/2025 5:01 PM,2.5,FALSE,TRUE,null,null,null,null,2.57,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,8,FALSE,xbox
+06/22/2025 5:10 PM,2.5,FALSE,FALSE,null,null,null,null,1.6,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,5,FALSE,xbox
+06/22/2025 5:23 PM,2.5,FALSE,TRUE,null,null,null,null,4.33,,,,,,,,FALSE,Luna,Strategist,Convoy,Midtown,8,FALSE,xbox
+06/22/2025 5:30 PM,2.5,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,5,FALSE,xbox
+06/22/2025 10:10 PM,2.5,FALSE,TRUE,null,null,null,null,6.67,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,8,TRUE,xbox
+06/22/2025 10:18 PM,2.5,FALSE,TRUE,null,null,null,null,19,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,6,FALSE,xbox
+06/22/2025 10:38 PM,2.5,FALSE,FALSE,null,null,null,null,3.8,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,13,FALSE,xbox
+06/22/2025 10:55 PM,2.5,FALSE,TRUE,null,null,null,null,4.14,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,13,TRUE,xbox
+06/24/2025 7:41 PM,2.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,"CnD,Luna",Strategist,Domination,Krakoa,9,FALSE,xbox
+06/30/2025 9:12 PM,2.5,FALSE,TRUE,null,null,null,null,7.5,,,,,,,,TRUE,CnD,Strategist,Convergence,Central Park,11,TRUE,xbox
+06/30/2025 9:27 PM,2.5,FALSE,TRUE,null,null,null,null,1.86,,,,,,,,FALSE,"Namor,Peni",DPS,Convergence,Shin-Shibuya,11,FALSE,xbox
+06/30/2025 9:34 PM,2.5,FALSE,TRUE,null,null,null,null,3,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,5,FALSE,xbox
+06/30/2025 9:44 PM,2.5,FALSE,FALSE,null,null,null,null,0.33,,,,,,,,FALSE,"Namor,Reed,Peni",DPS,Domination,Birnin T'Challa,6,FALSE,xbox
+06/30/2025 9:56 PM,2.5,FALSE,TRUE,null,null,null,null,19,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,8,FALSE,xbox
+06/30/2025 10:07 PM,2.5,FALSE,FALSE,null,null,null,null,1.2,,,,,,,,FALSE,"Namor,Bucky,Reed",DPS,Domination,Hell's Heaven,8,FALSE,xbox
+06/30/2025 10:23 PM,2.5,FALSE,FALSE,null,null,null,null,3.5,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,11,FALSE,xbox
+06/30/2025 10:33 PM,2.5,FALSE,TRUE,null,null,null,null,36,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,5,TRUE,xbox
+07/02/2025 10:25 AM,2.5,FALSE,TRUE,null,null,null,null,9.67,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,8,TRUE,xbox
+07/02/2025 5:19 PM,2.5,FALSE,FALSE,null,null,null,null,1.75,,,,,,,,TRUE,"Namor,CnD",DPS,Convoy,Midtown,4,FALSE,xbox
+07/02/2025 5:32 PM,2.5,FALSE,FALSE,null,null,null,null,0.33,,,,,,,,FALSE,"Rocket,Reed",Strategist,Domination,Birnin T'Challa,7,FALSE,xbox
+07/02/2025 5:44 PM,2.5,FALSE,TRUE,null,null,null,null,15.5,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,9,TRUE,xbox
+07/02/2025 7:43 PM,2.5,FALSE,FALSE,null,null,null,null,2.14,,,,,,,,FALSE,Peni,Tank,Convergence,Symbiotic Surface,10,FALSE,xbox
+07/02/2025 7:56 PM,2.5,FALSE,TRUE,null,null,null,null,19.5,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,10,TRUE,xbox
+07/02/2025 8:08 PM,2.5,FALSE,FALSE,null,null,null,null,3.2,,,,,,,,TRUE,"CnD,Rocket,Namor",Strategist,Domination,Hell's Heaven,7,FALSE,xbox
+07/02/2025 8:37 PM,2.5,FALSE,TRUE,null,null,null,null,9.33,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,10,FALSE,xbox
+07/02/2025 8:42 PM,2.5,FALSE,FALSE,null,null,null,null,1.67,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,6,FALSE,xbox
+07/02/2025 8:54 PM,2.5,FALSE,TRUE,null,null,null,null,9.8,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,10,TRUE,xbox
+07/02/2025 9:03 PM,2.5,FALSE,TRUE,null,null,null,null,15,,,,,,,,FALSE,Emma,Tank,Convergence,Shin-Shibuya,6,FALSE,xbox
+07/02/2025 9:14 PM,2.5,FALSE,TRUE,null,null,null,null,3.33,,,,,,,,FALSE,Rocket,Strategist,Convoy,Arakko,5,FALSE,xbox
+07/02/2025 9:21 PM,2.5,FALSE,TRUE,null,null,null,null,12,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,5,FALSE,xbox
+07/03/2025 2:11 PM,2.5,FALSE,FALSE,null,null,null,null,3.25,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,8,FALSE,xbox
+07/03/2025 2:21 PM,2.5,FALSE,TRUE,null,null,null,null,2.8,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,8,FALSE,xbox
+07/03/2025 2:31 PM,2.5,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,5,FALSE,xbox
+07/03/2025 2:38 PM,2.5,FALSE,TRUE,null,null,null,null,4.33,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,5,FALSE,xbox
+07/03/2025 3:03 PM,2.5,FALSE,FALSE,null,null,null,null,3,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,10,FALSE,xbox
+07/03/2025 3:19 PM,2.5,FALSE,FALSE,null,null,null,null,1.5,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,7,FALSE,xbox
+07/03/2025 3:24 PM,2.5,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,5,FALSE,xbox
+07/03/2025 3:31 PM,2.5,FALSE,TRUE,null,null,null,null,9,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,4,FALSE,xbox
+07/03/2025 3:41 PM,2.5,FALSE,FALSE,null,null,null,null,1.5,,,,,,,,FALSE,"CnD,Luna",Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+07/03/2025 3:52 PM,2.5,FALSE,TRUE,null,null,null,null,15,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,15,FALSE,xbox
+07/03/2025 6:15 PM,2.5,FALSE,TRUE,null,null,null,null,10,,,,,,,,FALSE,Emma,Tank,Convergence,Central Park,7,FALSE,xbox
+07/03/2025 6:48 PM,2.5,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,6,FALSE,xbox
+07/03/2025 8:21 PM,2.5,FALSE,FALSE,null,null,null,null,1.8,,,,,,,,FALSE,"Emma,Peni",Tank,Convoy,Midtown,9,FALSE,xbox
+07/03/2025 8:39 PM,2.5,FALSE,TRUE,null,null,null,null,9,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,13,TRUE,xbox
+07/03/2025 8:52 PM,2.5,TRUE,TRUE,32,3583,S1,FALSE,5.6,,,,,,,,FALSE,CnD,Strategist,Domination,Birnin T'Challa,8,FALSE,xbox
+07/03/2025 9:14 PM,2.5,TRUE,FALSE,-21,3563,S1,FALSE,5.82,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,16,FALSE,xbox
+07/03/2025 9:28 PM,2.5,TRUE,TRUE,23,3587,S1,FALSE,3,,,,,,,,FALSE,Namor,DPS,Donination,Krakoa,10,FALSE,xbox
+07/04/2025 2:10 AM,2.5,FALSE,FALSE,null,null,null,null,0.4,,,,,,,,FALSE,"Peni,Luna",Tank,Domination,Royal Palace,5,FALSE,xbox
+07/04/2025 12:00 PM,2.5,FALSE,FALSE,null,null,null,null,8.5,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,11,FALSE,xbox
+07/04/2025 12:15 PM,2.5,FALSE,FALSE,null,null,null,null,3,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,10,FALSE,xbox
+07/04/2025 12:27 PM,2.5,FALSE,TRUE,null,null,null,null,38,,,,,,,,TRUE,Namor,DPS,Domination,Hell's Heaven,9,TRUE,xbox
+07/04/2025 12:38 PM,2.5,FALSE,FALSE,null,null,null,null,3,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,9,FALSE,xbox
+07/04/2025 12:46 PM,2.5,FALSE,TRUE,null,null,null,null,17,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,4,TRUE,xbox
+07/04/2025 12:56 PM,2.5,TRUE,FALSE,0,3587,S1,FALSE,0,,,,,,,,FALSE,"CnD,Namor",Strategist,Convergence,Symbiotic Surface,5,FALSE,xbox
+07/07/2025 5:34 PM,2.5,FALSE,TRUE,null,null,null,null,12,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,12,TRUE,xbox
+07/07/2025 5:56 PM,2.5,FALSE,TRUE,null,null,null,null,6,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,12,FALSE,xbox
+07/07/2025 6:06 PM,2.5,FALSE,FALSE,null,null,null,null,2.67,,,,,,,,FALSE,"Rocket,Loki",Strategist,Convoy,Spider-Islands,6,FALSE,xbox
+07/07/2025 6:15 PM,2.5,FALSE,FALSE,null,null,null,null,0.33,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,7,FALSE,xbox
+07/07/2025 9:48 PM,2.5,TRUE,TRUE,30,3617,G3,TRUE,7.14,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,13,FALSE,xbox
+07/09/2025 5:20 PM,2.5,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,10,TRUE,xbox
+07/09/2025 5:36 PM,2.5,TRUE,TRUE,29,3647,G3,FALSE,44,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,9,FALSE,xbox
+07/09/2025 7:54 PM,2.5,TRUE,TRUE,27,3674,G3,FALSE,3.71,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,14,FALSE,xbox
+07/09/2025 8:09 PM,2.5,FALSE,FALSE,null,null,null,null,2.6,,,,,,,,TRUE,Luna,Strategist,Convergence,Hall of Djalia,7,FALSE,xbox
+07/09/2025 11:16 PM,2.5,FALSE,FALSE,null,null,null,null,6.33,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,11,FALSE,xbox
+07/10/2025 4:53 PM,2.5,TRUE,TRUE,31,3705,G2,TRUE,7,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,11,FALSE,xbox
+07/10/2025 5:02 PM,2.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,3,FALSE,xbox
+07/10/2025 5:08 PM,2.5,FALSE,FALSE,null,null,null,null,2.67,,,,,,,,FALSE,Luna,Strategist,Convergence,Central Park,5,FALSE,xbox
+07/10/2025 5:17 PM,2.5,FALSE,FALSE,null,null,null,null,2.5,,,,,,,,FALSE,Luna,Strategist,Convoy,Yggdrasill Path,5,FALSE,xbox
+07/10/2025 5:50 PM,2.5,FALSE,TRUE,null,null,null,null,6.8,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,13,TRUE,xbox
+07/10/2025 7:02 PM,2.5,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,TRUE,"Luna,Ultron",Strategist,Convoy,Midtown,3,FALSE,xbox
+07/10/2025 7:14 PM,2.5,TRUE,TRUE,34,3739,G2,FALSE,30,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,5,FALSE,xbox
+07/10/2025 7:34 PM,2.5,TRUE,TRUE,38,3778,G2,FALSE,5,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,12,FALSE,xbox
+07/11/2025 3:29 PM,3,TRUE,FALSE,-11,3039,B3,FALSE,1.6,,,,,,,,FALSE,CnD,Strategist,Domination,Birnin T'Challa,6,FALSE,xbox
+07/11/2025 3:40 PM,3,TRUE,TRUE,25,3065,B3,FALSE,5,,,,,,,,FALSE,Namor,DPS,NaN,NaN ,6,FALSE,xbox
+07/11/2025 3:51 PM,3,TRUE,TRUE,38,3103,B2,TRUE,27,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,6,FALSE,xbox
+07/11/2025 5:25 PM,3,TRUE,FALSE,-15,3089,B2,FALSE,6.33,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,9,FALSE,xbox
+07/11/2025 6:01 PM,3,TRUE,TRUE,33,3122,B2,FALSE,15.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,10,FALSE,xbox
+07/12/2025 4:21 PM,3,TRUE,FALSE,-23,3100,B2,FALSE,4.71,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,14,FALSE,xbox
+07/12/2025 4:37 PM,3,TRUE,TRUE,37,3138,B2,FALSE,3.14,,,,,,,,TRUE,"Namor,CnD",DPS,Convoy,Spider-Islands,11,FALSE,xbox
+07/12/2025 4:53 PM,3,TRUE,FALSE,0,3138,B2,FALSE,1.43,,,,,,,,FALSE,"CnD,Namor",Strategist,Domination,Krakoa,7,FALSE,xbox
+07/12/2025 5:01 PM,3,TRUE,FALSE,-10,3128,B2,FALSE,0.67,,,,,,,,TRUE,Namor,DPS,Domination,Birnin T'Challa,4,FALSE,xbox
+07/12/2025 5:13 PM,3,FALSE,FALSE,null,null,null,null,0.8,,,,,,,,FALSE,"Peni,Namor,Iron Fist",Tank,Convergence,Central Park,5,FALSE,xbox
+07/12/2025 5:25 PM,3,FALSE,TRUE,null,null,null,null,14,,,,,,,,FALSE,Clint,DPS,Convoy,Spider-Islands,9,TRUE,xbox
+07/12/2025 5:43 PM,3,FALSE,FALSE,null,null,null,null,1.5,,,,,,,,FALSE,Namor,DPS,NaN,NaN ,7,FALSE,xbox
+07/12/2025 5:53 PM,3,FALSE,TRUE,null,null,null,null,37,,,,,,,,FALSE,CnD,Strategist,Convergence,Shin-Shibuya,10,TRUE,xbox
+07/13/2025 10:24 AM,3,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Peni,Tank,Convergence,Shin-Shibuya,5,FALSE,xbox
+07/13/2025 10:36 AM,3,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,"Luna,Bucky,Namor",Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+07/13/2025 10:41 AM,3,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,"Strange,CnD,Namor",Tank,Convergence,Hall of Djalia,4,FALSE,xbox
+07/13/2025 10:50 AM,3,FALSE,TRUE,null,null,null,null,18,,,,,,,,FALSE,Namor,DPS,NaN,NaN ,5,TRUE,xbox
+07/13/2025 3:21 PM,3,FALSE,FALSE,null,null,null,null,1.57,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,7,FALSE,xbox
+07/13/2025 3:32 PM,3,FALSE,TRUE,null,null,null,null,26,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,7,TRUE,xbox
+07/13/2025 3:52 PM,3,FALSE,FALSE,null,null,null,null,1.6,,,,,,,,FALSE,"Luna,Emma,CnD",Strategist,Convergence,Symbiotic Surface,4,FALSE,xbox
+07/13/2025 4:06 PM,3,FALSE,TRUE,null,null,null,null,21.5,,,,,,,,TRUE,Namor,DPS,Convergence,Shin-Shibuya,9,TRUE,xbox
+07/13/2025 4:25 PM,3,FALSE,FALSE,null,null,null,null,9.6,,,,,,,,TRUE,CnD,Strategist,Domination,Krakoa,13,FALSE,xbox
+07/13/2025 4:32 PM,3,FALSE,TRUE,null,null,null,null,24.5,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,5,TRUE,xbox
+07/13/2025 4:42 PM,3,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,"CnD,Namor",Strategist,NaN,NaN ,5,FALSE,xbox
+07/13/2025 11:00 PM,3,FALSE,TRUE,null,null,null,null,5,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,7,FALSE,xbox
+07/14/2025 5:19 PM,3,FALSE,TRUE,null,null,null,null,8.75,,,,,,,,FALSE,CnD,Strategist,Domination,Royal Palace,9,FALSE,xbox
+07/14/2025 5:30 PM,3,FALSE,TRUE,null,null,null,null,14,,,,,,,,FALSE,Luna,Strategist,NaN,NaN ,6,FALSE,xbox
+07/14/2025 5:51 PM,3,FALSE,TRUE,null,null,null,null,4.83,,,,,,,,FALSE,"Luna,Namor",Strategist,Domination,Hell's Heaven,13,FALSE,xbox
+07/14/2025 6:13 PM,3,TRUE,FALSE,-16,3113,B2,FALSE,2.33,,,,,,,,FALSE,"Namor,CnD",DPS,Domination,Hell's Heaven,7,FALSE,xbox
+07/14/2025 6:48 PM,3,TRUE,FALSE,-19,3094,B2,FALSE,15.25,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,14,FALSE,xbox
+07/14/2025 7:07 PM,3,TRUE,TRUE,43,3137,B2,FALSE,9.17,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,15,FALSE,xbox
+07/15/2025 6:07 PM,3,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,5,FALSE,xbox
+07/15/2025 6:40 PM,3,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,5,FALSE,xbox
+07/15/2025 6:53 PM,3,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Namor,DPS,Convergence,Hall of Djalia,10,TRUE,xbox
+07/15/2025 7:05 PM,3,FALSE,FALSE,null,null,null,null,2.67,,,,,,,,FALSE,"CnD,Luna",Strategist,Domination,Birnin T'Challa,9,FALSE,xbox
+07/15/2025 7:14 PM,3,FALSE,FALSE,null,null,null,null,15,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,6,TRUE,xbox
+07/15/2025 7:22 PM,3,FALSE,FALSE,null,null,null,null,2.67,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,5,FALSE,xbox
+07/15/2025 7:32 PM,3,FALSE,TRUE,null,null,null,null,12.67,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,8,TRUE,xbox
+07/15/2025 7:41 PM,3,FALSE,FALSE,null,null,null,null,3,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,6,FALSE,xbox
+07/15/2025 7:49 PM,3,FALSE,TRUE,null,null,null,null,40,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,6,TRUE,xbox
+07/16/2025 6:24 PM,3,FALSE,TRUE,null,null,null,null,7.33,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,7,FALSE,xbox
+07/16/2025 6:31 PM,3,FALSE,TRUE,null,null,null,null,13,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+07/16/2025 6:45 PM,3,FALSE,TRUE,null,null,null,null,20,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,7,TRUE,xbox
+07/16/2025 6:51 PM,3,FALSE,FALSE,null,null,null,null,2.33,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,8,FALSE,xbox
+07/17/2025 6:10 PM,3,FALSE,FALSE,null,null,null,null,4,,,,,,,,FALSE,Susan,Strategist,NaN,NaN ,13,FALSE,xbox
+07/17/2025 6:21 PM,3,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,8,TRUE,xbox
+07/17/2025 6:50 PM,3,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,8,FALSE,xbox
+07/17/2025 7:01 PM,3,FALSE,FALSE,null,null,null,null,3.6,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,9,FALSE,xbox
+07/17/2025 7:09 PM,3,FALSE,TRUE,null,null,null,null,20,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,5,FALSE,xbox
+07/17/2025 7:17 PM,3,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,5,FALSE,xbox
+07/17/2025 7:23 PM,3,FALSE,FALSE,null,null,null,null,0.25,,,,,,,,FALSE,Emma,Tank,Convoy,Midtown,5,FALSE,xbox
+07/17/2025 10:33 PM,3,FALSE,TRUE,null,null,null,null,3.29,,,,,,,,FALSE,Susan,Strategist,NaN,NaN ,16,FALSE,xbox
+07/17/2025 10:44 PM,3,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,8,FALSE,xbox
+07/17/2025 10:55 PM,3,FALSE,FALSE,null,null,null,null,1.86,,,,,,,,FALSE,Susan,Strategist,Convergence,Symbiotic Surface,9,FALSE,xbox
+07/17/2025 11:03 PM,3,FALSE,TRUE,null,null,null,null,25,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,5,TRUE,xbox
+07/17/2025 11:20 PM,3,FALSE,FALSE,null,null,null,null,1.75,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,12,FALSE,xbox
+07/17/2025 11:37 PM,3,FALSE,TRUE,null,null,null,null,6.67,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,8,TRUE,xbox
+07/18/2025 12:13 AM,3,FALSE,TRUE,null,null,null,null,19,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,5,TRUE,xbox
+07/18/2025 12:21 AM,3,FALSE,FALSE,null,null,null,null,0.29,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,5,FALSE,xbox
+07/18/2025 12:32 AM,3,FALSE,TRUE,null,null,null,null,26,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,7,TRUE,xbox
+07/18/2025 12:42 AM,3,FALSE,FALSE,null,null,null,null,0.75,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,6,FALSE,xbox
+07/18/2025 12:51 AM,3,FALSE,TRUE,null,null,null,null,39,,,,,,,,FALSE,Susan,Strategist,Convergence,Symbiotic Surface,6,TRUE,xbox
+07/18/2025 1:15 AM,3,TRUE,TRUE,33,3171,B2,FALSE,5.29,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,16,FALSE,xbox
+07/18/2025 4:06 PM,3,FALSE,TRUE,null,null,null,null,18.5,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,7,TRUE,xbox
+07/18/2025 4:29 PM,3,FALSE,TRUE,null,null,null,null,11,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,11,FALSE,xbox
+07/18/2025 4:42 PM,3,FALSE,FALSE,null,null,null,null,7,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,8,FALSE,xbox
+07/18/2025 4:53 PM,3,FALSE,TRUE,null,null,null,null,33,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,7,TRUE,xbox
+07/18/2025 8:38 PM,3,FALSE,TRUE,null,null,null,null,4.6,,,,,,,,TRUE,"Susan,Namor",Strategist,Convergence,Symbiotic Surface,10,FALSE,xbox
+07/18/2025 8:58 PM,3,FALSE,TRUE,null,null,null,null,29,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,5,TRUE,xbox
+07/19/2025 8:21 PM,3,FALSE,TRUE,null,null,null,null,24,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,6,FALSE,xbox
+07/19/2025 8:47 PM,3,TRUE,TRUE,31,3202,B1,TRUE,12.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,10,FALSE,xbox
+07/19/2025 9:03 PM,3,TRUE,FALSE,0,3202,B1,FALSE,0.75,,,,,,,,FALSE,Susan,Strategist,Domination,Midtown,9,FALSE,xbox
+07/19/2025 9:19 PM,3,TRUE,TRUE,30,3233,B1,FALSE,15.5,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,12,FALSE,xbox
+07/20/2025 7:53 PM,3,FALSE,TRUE,null,null,null,null,31,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,5,TRUE,xbox
+07/20/2025 8:08 PM,3,TRUE,TRUE,40,3273,B1,FALSE,12.5,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,10,FALSE,xbox
+07/20/2025 8:20 PM,3,TRUE,TRUE,29,3303,S3,TRUE,7.5,,,,,,,,FALSE,Reed,DPS,Convoy,Arakko,7,FALSE,xbox
+07/20/2025 8:38 PM,3,TRUE,TRUE,30,3333,S3,FALSE,19,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,8,FALSE,xbox
+07/20/2025 8:48 PM,3,TRUE,FALSE,-19,3314,S3,FALSE,1.67,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+07/20/2025 8:57 PM,3,TRUE,FALSE,-15,3300,S3,FALSE,1.5,,,,,,,,FALSE,"Susan,CnD",Strategist,Convoy,Yggdrasill Path,5,FALSE,xbox
+07/20/2025 9:17 PM,3,TRUE,FALSE,-20,3281,S3,FALSE,4.73,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,16,FALSE,xbox
+07/21/2025 6:08 PM,3,FALSE,TRUE,null,null,null,null,13.5,,,,,,,,TRUE,Namor,DPS,Convoy,Spider-Islands,5,TRUE,xbox
+07/21/2025 6:28 PM,3,TRUE,FALSE,-22,3259,B1,FALSE,4.38,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,11,FALSE,xbox
+07/22/2025 12:16 AM,3,TRUE,TRUE,31,3290,B1,FALSE,7,,,,,,,,FALSE,CnD,Strategist,NaN,NaN ,12,FALSE,xbox
+07/22/2025 12:37 AM,3,TRUE,TRUE,32,3322,S3,TRUE,11,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,12,FALSE,xbox
+07/22/2025 1:05 AM,3,TRUE,FALSE,0,3322,S3,FALSE,1.83,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,13,FALSE,xbox
+07/25/2025 6:48 PM,3,FALSE,TRUE,null,null,null,null,42,,,,,,,,TRUE,Susan,Strategist,Convoy,Arakko,6,TRUE,xbox
+07/25/2025 7:07 PM,3,TRUE,TRUE,30,3353,S3,FALSE,10.75,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,13,FALSE,xbox
+07/25/2025 7:24 PM,3,TRUE,FALSE,-23,3331,S3,FALSE,2.86,,,,,,,,FALSE,"Susan,Namor,Luna",Strategist,NaN,NaN ,11,FALSE,xbox
+07/25/2025 8:14 PM,3,TRUE,FALSE,-19,3313,S3,FALSE,0.6,,,,,,,,FALSE,"Namor,Reed,Clint",DPS,Domination,Birnin T'Challa,8,FALSE,xbox
+07/25/2025 8:28 PM,3,TRUE,FALSE,-18,3295,S3,FALSE,2.17,,,,,,,,FALSE,"Luna,Namor,Susan",Strategist,NaN,NaN ,10,FALSE,xbox
+07/25/2025 8:38 PM,3,TRUE,FALSE,-11,3284,S3,FALSE,6,,,,,,,,FALSE,Luna,Strategist,Domination,Hell's Heaven,5,FALSE,xbox
+07/25/2025 8:50 PM,3,TRUE,FALSE,0,3284,S3,FALSE,1.83,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,8,FALSE,xbox
+07/26/2025 1:45 AM,3,TRUE,FALSE,-20,3265,B1,FALSE,5.5,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,12,FALSE,xbox
+07/26/2025 3:28 PM,3,TRUE,FALSE,-17,3248,B1,FALSE,1.09,,,,,,,,FALSE,"CnD,Luna,Susan",Strategist,Convergence,Hall of Djalia,15,FALSE,xbox
+07/26/2025 3:32 PM,3,TRUE,FALSE,-10,3239,B1,FALSE,0,,,,,,,,FALSE,"Susan,CnD",Strategist,NaN,NaN ,6,FALSE,xbox
+07/26/2025 4:08 PM,3,TRUE,FALSE,0,3239,B1,FALSE,4.25,,,,,,,,FALSE,"CnD,Susan",Strategist,Convoy,Arakko,6,FALSE,xbox
+07/26/2025 4:21 PM,3,FALSE,TRUE,null,null,null,null,64,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,9,TRUE,xbox
+07/26/2025 8:38 PM,3,TRUE,FALSE,-7,3232,B1,FALSE,2.25,,,,,,,,FALSE,"CnD,Susan",Strategist,Domination,Birnin T'Challa,8,FALSE,xbox
+07/26/2025 8:47 PM,3,TRUE,TRUE,32,3264,B1,FALSE,15,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+07/26/2025 9:01 PM,3,TRUE,TRUE,41,3306,S3,TRUE,31,,,,,,,,FALSE,CnD,Strategist,NaN,NaN ,6,FALSE,xbox
+07/26/2025 10:09 PM,3,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,6,FALSE,xbox
+07/26/2025 10:31 PM,3,TRUE,TRUE,30,3336,S3,FALSE,13.75,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,13,FALSE,xbox
+07/26/2025 10:42 PM,3,TRUE,FALSE,-12,3325,S3,FALSE,0,,,,,,,,FALSE,CnD,Strategist,NaN,NaN ,3,FALSE,xbox
+07/27/2025 4:55 PM,3,FALSE,TRUE,null,null,null,null,7.5,,,,,,,,FALSE,Luna,Strategist,NaN,NaN ,13,FALSE,xbox
+07/27/2025 5:04 PM,3,FALSE,FALSE,null,null,null,null,2,,,,,,,,TRUE,Namor,DPS,Convoy,Midtown,5,FALSE,xbox
+07/27/2025 5:16 PM,3,TRUE,FALSE,-15,3311,S3,FALSE,1.25,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+07/27/2025 5:30 PM,3,TRUE,TRUE,33,3344,S3,FALSE,13.67,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,9,FALSE,xbox
+07/27/2025 5:51 PM,3,TRUE,FALSE,-21,3324,S3,FALSE,8.33,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,16,FALSE,xbox
+07/27/2025 6:10 PM,3,TRUE,TRUE,31,3327,S3,FALSE,16.33,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,14,FALSE,xbox
+07/29/2025 9:41 PM,3,FALSE,TRUE,null,null,null,null,10,,,,,,,,FALSE,Luna,Strategist,Convergence,Hall of Djalia,10,TRUE,xbox
+07/29/2025 9:54 PM,3,FALSE,FALSE,null,null,null,null,0.33,,,,,,,,FALSE,Thor,Tank,Domination,Birnin T'Challa,6,FALSE,xbox
+07/29/2025 10:04 PM,3,FALSE,TRUE,null,null,null,null,10,,,,,,,,FALSE,Emma,Tank,Convergence,Shin-Shibuya,9,TRUE,xbox
+07/29/2025 10:08 PM,3,FALSE,TRUE,null,null,null,null,1,,,,,,,,FALSE,Emma,Tank,Domination,Birnin T'Challa,14,FALSE,xbox
+07/29/2025 10:19 PM,3,FALSE,FALSE,null,null,null,null,1.8,,,,,,,,FALSE,Susan,Strategist,NaN,NaN ,8,FALSE,xbox
+07/29/2025 10:35 PM,3,FALSE,FALSE,null,null,null,null,4.2,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,10,FALSE,xbox
+07/29/2025 10:39 PM,3,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Emma,Tank,Convoy,Yggdrasill Path,7,TRUE,xbox
+07/29/2025 10:47 PM,3,FALSE,TRUE,null,null,null,null,19,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,5,FALSE,xbox
+07/29/2025 11:00 PM,3,FALSE,TRUE,null,null,null,null,2.33,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,9,FALSE,xbox
+07/30/2025 6:57 PM,3,FALSE,TRUE,null,null,null,null,68,,,,,,,,FALSE,Luna,Strategist,Convergence,Shin-Shibuya,10,TRUE,xbox
+07/30/2025 7:15 PM,3,TRUE,FALSE,0,3356,S3,FALSE,2.5,,,,,,,,FALSE,"Luna,CnD",Strategist,Convergence,Central Park,10,FALSE,xbox
+08/03/2025 12:34 AM,3,FALSE,TRUE,null,null,null,null,32,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,5,TRUE,xbox
+08/03/2025 12:47 AM,3,FALSE,FALSE,null,null,null,null,2.75,,,,,,,,FALSE,Namor,DPS,Convoy,Spider-Islands,11,FALSE,xbox
+08/03/2025 12:59 AM,3,FALSE,TRUE,null,null,null,null,3.67,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,7,TRUE,xbox
+08/03/2025 1:10 AM,3,FALSE,FALSE,null,null,null,null,2.6,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,8,FALSE,xbox
+08/03/2025 1:23 AM,3,FALSE,TRUE,null,null,null,null,2.6,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,10,TRUE,xbox
+08/03/2025 9:31 PM,3,FALSE,TRUE,null,null,null,null,45,,,,,,,,FALSE,Luna,Strategist,Convergence,Central Park,10,TRUE,xbox
+08/03/2025 9:43 PM,3,FALSE,TRUE,null,null,null,null,9.33,,,,,,,,FALSE,Namor,DPS,NaN,NaN ,8,TRUE,xbox
+08/03/2025 9:57 PM,3,FALSE,FALSE,null,null,null,null,7,,,,,,,,FALSE,Luna,Strategist,Convoy,Spider-Islands,5,FALSE,xbox
+08/03/2025 10:22 PM,3,TRUE,FALSE,-11,3541,S3,FALSE,1.67,,,,,,,,FALSE,Luna,Strategist,Convoy,Midtown,6,FALSE,xbox
+08/03/2025 10:32 PM,3,TRUE,TRUE,31,3377,S3,FALSE,9.25,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,17,FALSE,xbox
+08/06/2025 8:30 PM,3,TRUE,TRUE,28,3392,S2,TRUE,8.33,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,16,FALSE,xbox
+08/06/2025 8:36 PM,3,TRUE,FALSE,-17,3389,S2,FALSE,5,,,,,,,,TRUE,CnD,Strategist,Convoy,Arakko,11,FALSE,xbox
+08/06/2025 9:01 PM,3,TRUE,FALSE,0,3389,S2,FALSE,3.4,,,,,,,,FALSE,CnD,Strategist,Domination,NaN ,10,FALSE,xbox
+08/06/2025 9:30 PM,3,TRUE,TRUE,33,3381,S3,FALSE,31,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,6,FALSE,xbox
+08/06/2025 9:52 PM,3,TRUE,FALSE,-24,3358,S3,FALSE,3,,,,,,,,FALSE,"Namor,Luna",DPS,Convergence,Hall of Djalia,15,FALSE,xbox
+08/06/2025 10:06 PM,3,TRUE,FALSE,-12,3346,S3,FALSE,1.33,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,7,FALSE,xbox
+08/07/2025 8:01 PM,3,TRUE,TRUE,37,3427,S2,TRUE,12.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,10,FALSE,xbox
+08/07/2025 8:16 PM,3,TRUE,TRUE,29,3456,S2 ,FALSE,12.33,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,10,FALSE,xbox
+08/07/2025 8:29 PM,3,TRUE,FALSE,-19,3438,S2,FALSE,3.75,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,7,FALSE,xbox
+08/07/2025 8:40 PM,3,TRUE,FALSE,-14,3424,S2,FALSE,0.83,,,,,,,,FALSE,"CnD,Namor",Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+08/07/2025 9:03 PM,3,TRUE,TRUE,29,3454,S2,FALSE,3.73,,,,,,,,FALSE,"Luna,CnD",Strategist,Convoy,Spider-Islands,19,FALSE,xbox
+08/07/2025 11:48 PM,3,TRUE,FALSE,12,3443,S2,FALSE,0.33,,,,,,,,FALSE,"Luna,Namor",Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+08/08/2025 12:14 AM,3,TRUE,TRUE,24,3468,S2,FALSE,4.22,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,19,FALSE,xbox
+08/09/2025 1:17 AM,3.5,TRUE,FALSE,-24,3444,S2,FALSE,3.89,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,14,FALSE,xbox
+08/09/2025 1:37 AM,3.5,TRUE,TRUE,31,3476,S2,FALSE,14.4,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,16,FALSE,xbox
+08/09/2025 2:00 AM,3.5,TRUE,FALSE,-24,3453,S2,FALSE,5.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,16,FALSE,xbox
+08/09/2025 2:12 AM,3.5,TRUE,TRUE,30,3483,S2,FALSE,14.5,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,9,FALSE,xbox
+08/09/2025 2:25 AM,3.5,TRUE,TRUE,30,3514,S1,TRUE,43,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,5,FALSE,xbox
+08/15/2025 7:30 PM,3.5,FALSE,TRUE,null,null,null,null,7.33,,,,,,,,FALSE,Luna,Strategist,Domination,Birnin T'Challa,9,TRUE,xbox
+08/15/2025 7:51 PM,3.5,FALSE,TRUE,null,null,null,null,17.5,,,,,,,,FALSE,Susan,Strategist,Domination,Royal Palace,12,FALSE,xbox
+08/16/2025 1:47 AM,3.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,6,FALSE,xbox
+08/16/2025 10:31 PM,3.5,FALSE,TRUE,null,null,null,null,28,,,,,,,,FALSE,Susan,Strategist,Convergence,Symbiotic Surface,5,TRUE,xbox
+08/16/2025 10:43 PM,3.5,TRUE,FALSE,-18,3497,S1,FALSE,1.8,,,,,,,,FALSE,"CnD,Susan",Strategist,Convoy,Arakko,5,FALSE,xbox
+08/16/2025 11:09 PM,3.5,TRUE,FALSE,-22,3475,S1,FALSE,4.6,,,,,,,,FALSE,Luna,Strategist,Convoy,Yggdrasill Path,18,FALSE,xbox
+08/16/2025 11:31 PM,3.5,FALSE,FALSE,null,null,null,null,2.2,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,5,FALSE,xbox
+08/16/2025 11:47 PM,3.5,TRUE,FALSE,0,3475,S1,FALSE,2.62,,,,,,,,FALSE,Luna,Strategist,Convoy,Spider-Islands,11,FALSE,xbox
+08/16/2025 11:59 PM,3.5,TRUE,FALSE,-14,3462,S2,FALSE,2.5,,,,,,,,FALSE,Luna,Strategist,Convergence,Hall of Djalia,8,FALSE,xbox
+08/17/2025 12:12 AM,3.5,TRUE,TRUE,33,3495,S2,FALSE,25,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,5,FALSE,xbox
+08/17/2025 12:23 AM,3.5,TRUE,TRUE,29,3525,S1,TRUE,8.67,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,8,FALSE,xbox
+08/17/2025 12:35 AM,3.5,TRUE,FALSE,-12,3513,S1,FALSE,2,,,,,,,,FALSE,Luna,Strategist,Convergence,Symbiotic Surface,5,FALSE,xbox
+08/17/2025 12:55 AM,3.5,TRUE,TRUE,30,3544,S1,FALSE,7.33,,,,,,,,FALSE,Luna,Strategist,Convergence,Central Park,14,FALSE,xbox
+08/17/2025 1:04 AM,3.5,TRUE,FALSE,-15,3529,S1,FALSE,1.33,,,,,,,,FALSE,"Susan,CnD",Strategist,Domination,Celestial Husk,5,FALSE,xbox
+08/17/2025 1:20 AM,3.5,TRUE,FALSE,-23,3506,S1,FALSE,4.8,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,11,FALSE,xbox
+08/17/2025 1:30 AM,3.5,TRUE,FALSE,0,3506,S1,FALSE,0.17,,,,,,,,FALSE,"CnD,Luna,Peni",Strategist,Domination,Hell's Heaven,6,FALSE,xbox
+08/17/2025 1:46 AM,3.5,TRUE,FALSE,-16,3491,S1,FALSE,3.57,,,,,,,,FALSE,Luna,Strategist,Domination,Birnin T'Challa,11,FALSE,xbox
+08/17/2025 2:04 AM,3.5,TRUE,FALSE,-21,3470,S1,FALSE,1.54,,,,,,,,FALSE,"Luna,Susan",Strategist,Convoy,Spider-Islands,13,FALSE,xbox
+08/17/2025 2:18 AM,3.5,TRUE,FALSE,-20,3451,S2,FALSE,2.29,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,9,FALSE,xbox
+08/17/2025 2:35 AM,3.5,TRUE,TRUE,25,3476,S2,FALSE,9.5,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,11,FALSE,xbox
+08/18/2025 9:27 PM,3.5,FALSE,TRUE,null,null,null,null,37,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,6,TRUE,xbox
+08/18/2025 9:37 PM,3.5,TRUE,TRUE,27,3503,S1,TRUE,13.5,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,6,FALSE,xbox
+08/18/2025 9:50 PM,3.5,TRUE,TRUE,33,3537,S1,FALSE,6,,,,,,,,FALSE,CnD,Strategist,Domination,Hell's Heaven,8,FALSE,xbox
+08/18/2025 10:14 PM,3.5,TRUE,FALSE,-16,3522,S1,FALSE,7.29,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,16,FALSE,xbox
+08/18/2025 10:27 PM,3.5,TRUE,TRUE,34,3556,S1,FALSE,16,,,,,,,,FALSE,CnD,Strategist,Domination,Celestial Husk,9,FALSE,xbox
+08/18/2025 10:36 PM,3.5,TRUE,TRUE,32,3588,S1,FALSE,27,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+08/18/2025 10:48 PM,3.5,TRUE,TRUE,36,3625,G3,TRUE,30,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,8,FALSE,xbox
+08/18/2025 11:15 PM,3.5,TRUE,FALSE,0,3625,G3,FALSE,3.25,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,13,FALSE,xbox
+08/18/2025 11:27 PM,3.5,TRUE,FALSE,-19,3607,G3,FALSE,1.25,,,,,,,,FALSE,CnD,Strategist,Domination,Birnin T'Challa,7,FALSE,xbox
+08/19/2025 9:14 PM,3.5,FALSE,TRUE,null,null,null,null,27,,,,,,,,FALSE,Susan,Strategist,Convoy,Spider-Islands,6,TRUE,xbox
+08/19/2025 9:25 PM,3.5,FALSE,FALSE,null,null,null,null,3.2,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,8,FALSE,xbox
+08/30/2025 11:23 PM,3.5,FALSE,TRUE,null,null,null,null,26.33,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,10,TRUE,xbox
+08/30/2025 11:42 PM,3.5,TRUE,TRUE,35,3642,G3,FALSE,17,,,,,,,,TRUE,Susan,Strategist,Convergence,Symbiotic Surface,12,FALSE,xbox
+08/31/2025 10:05 PM,3.5,TRUE,FALSE,-24,3618,G3,FALSE,8,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,13,FALSE,xbox
+08/31/2025 10:50 PM,3.5,FALSE,TRUE,null,null,null,null,9,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,8,TRUE,xbox
+09/02/2025 4:50 PM,3.5,TRUE,TRUE,25,3643,G3,FALSE,4,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,14,FALSE,xbox
+09/02/2025 4:57 PM,3.5,TRUE,TRUE,31,3675,G3,FALSE,24,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,4,FALSE,xbox
+09/02/2025 5:18 PM,3.5,TRUE,FALSE,-17,3658,G3,FALSE,5.38,,,,,,,,TRUE,CnD,Strategist,Convergence,Symbiotic Surface,15,FALSE,xbox
+09/02/2025 5:33 PM,3.5,TRUE,FALSE,-19,3639,G3,FALSE,1.4,,,,,,,,FALSE,Susan,Strategist,Domination,Celestial Husk,7,FALSE,xbox
+09/02/2025 5:51 PM,3.5,TRUE,TRUE,28,3667,G3,FALSE,13.6,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,14,FALSE,xbox
+09/14/2025 10:49 PM,4,FALSE,FALSE,null,null,null,null,1.5,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,9,FALSE,xbox
+09/14/2025 11:04 PM,4,FALSE,TRUE,null,null,null,null,10.4,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,13,TRUE,xbox
+09/14/2025 11:22 PM,4,TRUE,FALSE,0,3000,B3,FALSE,7.62,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,13,FALSE,xbox
+09/14/2025 11:39 PM,4,TRUE,FALSE,0,3000,B3,FALSE,2.12,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,13,FALSE,xbox
+09/24/2025 11:16 PM,4,TRUE,TRUE,41,3041,B3,FALSE,7.67,,,,,,,,FALSE,"CnD,Namor",Strategist,Domination,Birnin T'Challa,18,FALSE,xbox
+09/24/2025 11:34 PM,4,TRUE,TRUE,23,3064,B3,FALSE,5.4,,,,,,,,FALSE,Luna,Strategist,Convoy,Yggdrasill Path,14,FALSE,xbox
+09/25/2025 12:21 AM,4,TRUE,FALSE,-17,3048,B3,FALSE,1.83,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,10,FALSE,xbox
+09/25/2025 12:39 AM,4,TRUE,FALSE,0,3048,B3,FALSE,2.4,,,,,,,,FALSE,CnD,Strategist,Convoy,Midtown,11,FALSE,xbox
+09/25/2025 12:49 AM,4,TRUE,FALSE,-15,3034,B3,FALSE,0.8,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,7,FALSE,xbox
+09/25/2025 1:08 AM,4,TRUE,FALSE,-19,3015,B3,FALSE,3.38,,,,,,,,FALSE,"CnD,Susan,Luna",Strategist,Convergence,Hall of Djalia,13,FALSE,xbox
+09/25/2025 1:15 AM,4,TRUE,FALSE,-2,3013,B3,FALSE,5,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,4,FALSE,xbox
+09/29/2025 5:03 PM,4,TRUE,TRUE,37,3051,B3,FALSE,7.57,,,,,,,,FALSE,CnD,Strategist,Domination,Birnin T'Challa,14,FALSE,xbox
+09/29/2025 5:24 PM,4,TRUE,TRUE,43,3095,B3,FALSE,18.25,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,17,FALSE,xbox
+09/29/2025 5:42 PM,4,TRUE,TRUE,30,3125,B2,TRUE,10.25,,,,,,,,FALSE,"CnD,Peni",Strategist,Convoy,Yggdrasill Path,13,FALSE,xbox
+09/29/2025 6:13 PM,4,TRUE,FALSE,0,3125,B2,FALSE,1.5,,,,,,,,FALSE,"CnD,Luna",Strategist,Convergence,Symbiotic Surface,5,FALSE,xbox
+09/29/2025 6:22 PM,4,TRUE,FALSE,-11,3114,B2,FALSE,2.5,,,,,,,,FALSE,"Susan,CnD",Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+09/29/2025 6:30 PM,4,TRUE,FALSE,-10,3104,B2,FALSE,0,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,4,FALSE,xbox
+09/29/2025 6:39 PM,4,TRUE,TRUE,34,3139,B2,FALSE,23,,,,,,,,FALSE,Luna,Strategist,Convoy,Yggdrasill Path,5,FALSE,xbox
+09/29/2025 6:55 PM,4,TRUE,FALSE,-12,3128,B2,FALSE,1,,,,,,,,FALSE,"CnD,Susan",Strategist,Convoy,Spider-Islands,6,FALSE,xbox
+09/29/2025 7:19 PM,4,TRUE,FALSE,0,3128,B2,FALSE,4.5,,,,,,,,FALSE,"Luna,CnD",Strategist,Domination,Hell's Heaven,12,FALSE,xbox
+09/29/2025 7:38 PM,4,TRUE,TRUE,44,3172,B2,FALSE,16.67,,,,,,,,TRUE,CnD,Strategist,Convoy,Arakko,13,FALSE,xbox
+10/01/2025 7:10 PM,4,TRUE,TRUE,33,3205,B1,TRUE,8.33,,,,,,,,FALSE,CnD,Strategist,Domination,Celestial Husk,7,FALSE,xbox
+10/01/2025 7:35 PM,4,TRUE,FALSE,-21,3185,B1,FALSE,4.91,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,18,FALSE,xbox
+10/02/2025 12:14 AM,4,TRUE,TRUE,42,3227,B1,FALSE,16.67,,,,,,,,TRUE,CnD,Strategist,Convoy,Yggdrasill Path,13,FALSE,xbox
+10/02/2025 12:27 AM,4,TRUE,TRUE,28,3256,B1,FALSE,9,,,,,,,,FALSE,Luna,Strategist,Convoy,Arakko,6,FALSE,xbox
+10/02/2025 12:39 AM,4,TRUE,FALSE,-10,3247,B1,FALSE,1.14,,,,,,,,FALSE,CnD,Strategist,Domination,Celestial Husk,7,FALSE,xbox
+10/02/2025 1:06 AM,4,TRUE,FALSE,-17,3230,B1,FALSE,6,,,,,,,,FALSE,CnD,Strategist,Convergence,Hall of Djalia,11,FALSE,xbox
+10/03/2025 1:26 AM,4,TRUE,TRUE,40,3271,B1,FALSE,16.5,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,8,FALSE,xbox
+10/03/2025 1:37 AM,4,TRUE,FALSE,0,3271,B1,FALSE,2,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,7,FALSE,xbox
+10/03/2025 1:50 AM,4,TRUE,FALSE,-19,3252,B1,FALSE,2.33,,,,,,,,FALSE,"Susan,CnD,Bucky",Strategist,Convoy,Midtown,10,FALSE,xbox
+10/03/2025 2:01 AM,4,TRUE,FALSE,-13,3240,B1,FALSE,2.75,,,,,,,,TRUE,Peni,Tank,Convoy,Spider-Islands,5,FALSE,xbox
+10/05/2025 8:02 PM,4,FALSE,TRUE,null,null,null,null,15.5,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,8,TRUE,xbox
+10/05/2025 8:24 PM,4,TRUE,TRUE,30,3270,B1,FALSE,6.17,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,15,FALSE,xbox
+10/05/2025 8:37 PM,4,TRUE,TRUE,31,3302,S3,TRUE,8.5,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,5,FALSE,xbox
+10/05/2025 9:01 PM,4,TRUE,FALSE,-18,3284,S3,FALSE,3.8,,,,,,,,FALSE,CnD,Strategist,Convergence,Symbiotic Surface,13,FALSE,xbox
+10/06/2025 8:05 PM,4,TRUE,FALSE,-10,3274,S3,FALSE,0,,,,,,,,FALSE,"Peni,Luna",Tank,Convergence,Hall of Djalia,5,FALSE,xbox
+10/06/2025 8:21 PM,4,TRUE,FALSE,0,3274,S3,FALSE,3.43,,,,,,,,FALSE,"Luna,CnD",Strategist,Convoy,Arakko,11,FALSE,xbox
+10/06/2025 10:49 PM,4,TRUE,FALSE,-22,3253,B1,FALSE,4.18,,,,,,,,FALSE,"CnD,Luna",Strategist,Convergence,Heart of Heaven,16,FALSE,xbox
+10/06/2025 11:04 PM,4,FALSE,TRUE,null,null,null,null,30,,,,,,,,TRUE,Namor,DPS,Domination,Celestial Husk,12,TRUE,xbox
+10/06/2025 11:17 PM,4,FALSE,TRUE,null,null,null,null,2,,,,,,,,FALSE,"Strange,Peni,Thing",Tank,Convoy,Yggdrasill Path,8,FALSE,xbox
+10/06/2025 11:25 PM,4,FALSE,FALSE,null,null,null,null,3.6,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,10,FALSE,xbox
+10/06/2025 11:42 PM,4,FALSE,TRUE,null,null,null,null,21.33,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,13,TRUE,xbox
+10/06/2025 11:50 PM,4,FALSE,TRUE,null,null,null,null,28,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,5,FALSE,xbox
+10/06/2025 11:58 PM,4,FALSE,FALSE,null,null,null,null,17,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,5,FALSE,xbox
+10/17/2025 12:00 AM,4.5,FALSE,FALSE,null,null,null,null,10,,,,,,,,FALSE,Susan,Strategist,Convergence,Symbiotic Surface,9,FALSE,xbox
+10/17/2025 9:47 PM,4.5,FALSE,TRUE,null,null,null,null,30.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,10,TRUE,xbox
+10/18/2025 12:48 AM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Peni,Tank,Convoy,Spider-Islands,0.033333333,FALSE,xbox
+10/18/2025 12:57 AM,4.5,FALSE,TRUE,null,null,null,null,26.5,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,7,TRUE,xbox
+10/18/2025 1:10 AM,4.5,FALSE,TRUE,null,null,null,null,11.33,,,,,,,,FALSE,Susan,Strategist,Domination,Celestial Husk,9,FALSE,xbox
+10/19/2025 8:30 PM,4.5,FALSE,TRUE,null,null,null,null,6,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,13,TRUE,xbox
+10/19/2025 8:40 PM,4.5,FALSE,FALSE,null,null,null,null,1.75,,,,,,,,FALSE,"Susan,Namor",Strategist,Convergence,Central Park,8,FALSE,xbox
+10/19/2025 9:42 PM,4.5,TRUE,TRUE,41,3294,B1,FALSE,14.2,,,,,,,,FALSE,"CnD,Susan",Strategist,Convoy,Spider-Islands,14,FALSE,xbox
+10/20/2025 2:15 PM,4.5,TRUE,FALSE,-21,3274,B1,FALSE,6.33,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,7,FALSE,xbox
+10/20/2025 4:04 PM,4.5,FALSE,TRUE,null,null,null,null,9.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Symbiotic Surface,10,TRUE,xbox
+10/20/2025 11:32 PM,4.5,TRUE,TRUE,39,3313,S3,TRUE,17.33,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,11,FALSE,xbox
+10/21/2025 2:25 PM,4.5,TRUE,FALSE,-9,3305,S3,FALSE,3.75,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,6,FALSE,xbox
+10/21/2025 2:37 PM,4.5,FALSE,TRUE,null,null,null,null,6.88,,,,,,,,FALSE,Susan,Strategist,Convergence,Heart of Heaven,11,TRUE,xbox
+10/21/2025 11:31 PM,4.5,TRUE,FALSE,-19,3286,S3,FALSE,2.12,,,,,,,,FALSE,"CnD,Susan,Luna",Strategist,Convoy,Spider-Islands,11,FALSE,xbox
+10/21/2025 11:44 PM,4.5,TRUE,FALSE,-16,3270,S3,FALSE,3,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,9,FALSE,xbox
+10/21/2025 11:55 PM,4.5,FALSE,TRUE,null,null,null,null,26.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,9,TRUE,xbox
+10/22/2025 12:06 AM,4.5,TRUE,FALSE,0,3270,S3,FALSE,2.8,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,7,FALSE,xbox
+10/22/2025 12:40 AM,4.5,FALSE,TRUE,null,null,null,null,7.5,,,,,,,,FALSE,Luna,Strategist,Domination,Royal Palace,13,TRUE,xbox
+10/25/2025 9:35 PM,4.5,FALSE,FALSE,null,null,null,null,3,,,,,,,,FALSE,"Susan,Namor",Strategist,Convoy,Midtown,5,FALSE,xbox
+10/25/2025 9:43 PM,4.5,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,4,FALSE,xbox
+10/25/2025 9:50 PM,4.5,FALSE,TRUE,null,null,null,null,17,,,,,,,,FALSE,Susan,Strategist,Convoy,Spider-Islands,6,FALSE,xbox
+10/31/2025 9:19 PM,4.5,FALSE,TRUE,null,null,null,null,13.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Heart of Heaven,10,TRUE,xbox
+10/31/2025 9:28 PM,4.5,FALSE,TRUE,null,null,null,null,4,,,,,,,,FALSE,"Namor,Susan",DPS,Domination,Royal Palace,6,FALSE,xbox
+10/31/2025 9:38 PM,4.5,FALSE,FALSE,null,null,null,null,11,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,7,FALSE,xbox
+10/31/2025 9:48 PM,4.5,TRUE,TRUE,33,3304,S3,FALSE,32,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,5,FALSE,xbox
+11/02/2025 1:47 PM,4.5,FALSE,TRUE,null,null,null,null,2.86,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,10,TRUE,xbox
+11/02/2025 1:54 PM,4.5,FALSE,FALSE,null,null,null,null,4,,,,,,,,FALSE,Peni,Tank,Convoy,Spider-Islands,5,FALSE,xbox
+11/02/2025 2:02 PM,4.5,FALSE,TRUE,null,null,null,null,9,,,,,,,,TRUE,Namor,DPS,Resource Rumble,Throne of Knull,5,FALSE,xbox
+11/02/2025 2:21 PM,4.5,TRUE,FALSE,-26,3278,S3,FALSE,3.22,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,14,FALSE,xbox
+11/03/2025 4:48 PM,4.5,TRUE,TRUE,32,3311,S3,FALSE,50,,,,,,,,FALSE,CnD,Strategist,Convoy,Yggdrasill Path,10,FALSE,xbox
+11/03/2025 5:06 PM,4.5,TRUE,TRUE,29,3340,S3,FALSE,13,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,8,FALSE,xbox
+11/03/2025 5:24 PM,4.5,TRUE,FALSE,-18,3322,S3,FALSE,2.27,,,,,,,,FALSE,"Luna,Susan",Strategist,Domination,Krakoa,12,FALSE,xbox
+11/03/2025 5:33 PM,4.5,TRUE,FALSE,-12,3310,S3,FALSE,1,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,5,FALSE,xbox
+11/03/2025 5:42 PM,4.5,TRUE,FALSE,-1,3309,S3,FALSE,0.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Heart of Heaven,5,FALSE,xbox
+11/03/2025 5:54 PM,4.5,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,"Susan,Ultron",Strategist,Convoy,Spider-Islands,10,TRUE,xbox
+11/03/2025 7:52 PM,4.5,FALSE,TRUE,null,null,null,null,26,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,8,FALSE,xbox
+11/03/2025 8:04 PM,4.5,FALSE,TRUE,null,null,null,null,4.75,,,,,,,,FALSE,Susan,Strategist,Domination,Royal Palace,8,FALSE,xbox
+11/03/2025 8:14 PM,4.5,FALSE,FALSE,null,null,null,null,3,,,,,,,,TRUE,Namor,DPS,Resource Rumble,Throne of Knull,8,FALSE,xbox
+11/05/2025 10:57 AM,4.5,FALSE,TRUE,null,null,null,null,36,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,7,TRUE,xbox
+11/05/2025 11:09 AM,4.5,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,8,FALSE,xbox
+11/05/2025 11:15 AM,4.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,"Namor,Clint",DPS,Convergence,Heart of Heaven,8,FALSE,xbox
+11/05/2025 11:29 AM,4.5,FALSE,TRUE,null,null,null,null,2.67,,,,,,,,FALSE,Peni,Tank,Domination,Royal Palace,7,FALSE,xbox
+11/05/2025 11:43 AM,4.5,FALSE,TRUE,null,null,null,null,12,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,8,FALSE,xbox
+11/05/2025 11:50 AM,4.5,FALSE,FALSE,null,null,null,null,1.75,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,5,FALSE,xbox
+11/05/2025 12:11 PM,4.5,TRUE,TRUE,30,3339,S3,FALSE,4.71,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,17,FALSE,xbox
+11/05/2025 12:22 PM,4.5,TRUE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,4,FALSE,xbox
+11/05/2025 12:30 PM,4.5,FALSE,TRUE,null,null,null,null,35,,,,,,,,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,5,TRUE,xbox
+11/05/2025 12:38 PM,4.5,TRUE,FALSE,-11,3329,S3,FALSE,0.33,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,4,FALSE,xbox
+11/05/2025 12:49 PM,4.5,FALSE,TRUE,null,null,null,null,13.67,,,,,,,,FALSE,Peni,Tank,Convoy,Spider-Islands,9,TRUE,xbox
+11/06/2025 1:56 AM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Susan,Strategist,Convergence,Heart of Heaven,6,FALSE,xbox
+11/08/2025 12:26 AM,4.5,TRUE,FALSE,-15,3314,S3,FALSE,1.14,,,,,,,,FALSE,"Susan,CnD",Strategist,Convergence,Heart of Heaven,6,FALSE,xbox
+11/08/2025 12:43 AM,4.5,TRUE,TRUE,29,3344,S3,FALSE,4,,,,,,,,FALSE,"Luna,CnD",Strategist,Domination,Hell's Heaven,13,FALSE,xbox
+11/08/2025 11:09 PM,4.5,TRUE,FALSE,-20,3325,S3,FALSE,6.33,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,13,FALSE,xbox
+11/08/2025 11:20 PM,4.5,FALSE,TRUE,null,null,null,null,1.5,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,14,FALSE,xbox
+11/08/2025 11:45 PM,4.5,FALSE,TRUE,null,null,null,null,18,,,,,,,,FALSE,Luna,Strategist,Convoy,Arakko,6,FALSE,xbox
+11/08/2025 11:57 PM,4.5,TRUE,FALSE,-16,3310,S3,FALSE,0.8,,,,,,,,FALSE,"Peni,CnD,Namor",Tank,Convergence,Symbiotic Surface,8,FALSE,xbox
+11/09/2025 12:09 AM,4.5,FALSE,FALSE,null,null,null,null,9.67,,,,,,,,FALSE,Namor,DPS,Convergence,Symbiotic Surface,9,FALSE,xbox
+11/09/2025 12:20 AM,4.5,FALSE,TRUE,null,null,null,null,2.33,,,,,,,,FALSE,"Peni,Thor",Tank,Domination,Birnin T'Challa,8,FALSE,xbox
+11/09/2025 4:17 PM,4.5,TRUE,FALSE,0,3310,S3,FALSE,1.62,,,,,,,,FALSE,"CnD,Susan,Luna",Strategist,Domination,Birnin T'Challa,11,FALSE,xbox
+11/09/2025 4:44 PM,4.5,FALSE,TRUE,null,null,null,null,6.67,,,,,,,,TRUE,"Peni,Strange",Tank,Domination,Royal Palace,11,FALSE,xbox
+11/09/2025 4:49 PM,4.5,FALSE,TRUE,null,null,null,null,3.14,,,,,,,,FALSE,"Peni,Thor",Tank,Convergence,Central Park,10,FALSE,xbox
+11/09/2025 5:48 PM,4.5,TRUE,FALSE,-14,3296,S3,FALSE,6.75,,,,,,,,TRUE,CnD,Strategist,Domination,Hell's Heaven,8,FALSE,xbox
+11/09/2025 6:05 PM,4.5,FALSE,FALSE,null,null,null,null,1.71,,,,,,,,FALSE,Peni,Tank,Domination,Celestial Husk,9,FALSE,xbox
+11/09/2025 6:17 PM,4.5,FALSE,TRUE,null,null,null,null,6.25,,,,,,,,FALSE,Namor,DPS,Convoy,Yggdrasill Path,10,TRUE,xbox
+11/09/2025 6:31 PM,4.5,FALSE,FALSE,null,null,null,null,1.8,,,,,,,,TRUE,Bucky,DPS,Convoy,Yggdrasill Path,4,FALSE,xbox
+11/09/2025 6:44 PM,4.5,FALSE,TRUE,null,null,null,null,5.62,,,,,,,,FALSE,Bucky,DPS,Convergence,Central Park,11,TRUE,xbox
+11/10/2025 1:08 AM,4.5,FALSE,TRUE,null,null,null,null,4.5,,,,,,,,FALSE,Bucky,DPS,Resource Rumble,Throne of Knull,9,FALSE,xbox
+11/10/2025 1:21 AM,4.5,FALSE,FALSE,null,null,null,null,2.14,,,,,,,,FALSE,"Peni,Bucky",DPS,Convoy,Midtown,10,FALSE,xbox
+11/10/2025 1:38 AM,4.5,FALSE,TRUE,null,null,null,null,14.33,,,,,,,,FALSE,Quill,DPS,Domination,Celestial Husk,11,TRUE,xbox
+11/10/2025 1:47 AM,4.5,FALSE,FALSE,null,null,null,null,0.83,,,,,,,,FALSE,Quill,DPS,Convoy,Yggdrasill Path,7,FALSE,xbox
+11/10/2025 1:54 AM,4.5,FALSE,TRUE,null,null,null,null,13,,,,,,,,FALSE,Quill,DPS,Convergence,Central Park,4,TRUE,xbox
+11/10/2025 2:11 AM,4.5,FALSE,TRUE,null,null,null,null,2.75,,,,,,,,FALSE,"Namor,Quill",DPS,Domination,Hell's Heaven,12,FALSE,xbox
+11/10/2025 2:20 AM,4.5,FALSE,FALSE,null,null,null,null,0.86,,,,,,,,FALSE,"Namor,Frank,Bucky",DPS,Convergence,Central Park,7,FALSE,xbox
+11/10/2025 2:32 AM,4.5,FALSE,TRUE,null,null,null,null,6.25,,,,,,,,FALSE,Bucky,DPS,Convoy,Yggdrasill Path,10,TRUE,xbox
+11/10/2025 3:00 AM,4.5,FALSE,FALSE,null,null,null,null,2.6,,,,,,,,FALSE,"Bucky,Storm,Namor",DPS,Convoy,Spider-Islands,8,FALSE,xbox
+11/10/2025 3:08 AM,4.5,FALSE,TRUE,null,null,null,null,18,,,,,,,,FALSE,Thing,Tank,Resource Rumble,Throne of Knull,6,TRUE,xbox
+11/10/2025 3:16 AM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Thing,Tank,Convergence,Central Park,5,FALSE,xbox
+11/10/2025 10:05 PM,4.5,FALSE,TRUE,null,null,null,null,24,,,,,,,,FALSE,Peni,Tank,Domination,Krakoa,9,FALSE,xbox
+11/10/2025 10:17 PM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,"Peni,Thing",Tank,Domination,Birnin T'Challa,7,FALSE,xbox
+11/10/2025 10:27 PM,4.5,TRUE,FALSE,-14,3283,S3,FALSE,14,,,,,,,,FALSE,"Susan,Namor",Strategist,Convoy,Arakko,11,FALSE,xbox
+11/10/2025 10:37 PM,4.5,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,"Bucky,Peni",DPS,Domination,Hell's Heaven,6,FALSE,xbox
+11/10/2025 10:55 PM,4.5,FALSE,TRUE,null,null,null,null,8,,,,,,,,FALSE,Jean,DPS,Domination,Royal Palace,14,TRUE,xbox
+11/10/2025 11:13 PM,4.5,FALSE,TRUE,null,null,null,null,1,,,,,,,,FALSE,Jean,DPS,Convoy,Spider-Islands,8,FALSE,xbox
+11/10/2025 11:16 PM,4.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Jean,DPS,Domination,Krakoa,7,FALSE,xbox
+11/10/2025 11:30 PM,4.5,FALSE,TRUE,null,null,null,null,4,,,,,,,,FALSE,Jean,DPS,Convoy,Arakko,10,TRUE,xbox
+11/11/2025 2:34 AM,4.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Jean,DPS,Convergence,Heart of Heaven,8,FALSE,xbox
+11/13/2025 1:20 PM,4.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Bucky,DPS,Convergence,Hall of Djalia,6,FALSE,xbox
+11/13/2025 1:31 PM,4.5,FALSE,TRUE,null,null,null,null,21,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,8,FALSE,xbox
+11/13/2025 1:38 PM,4.5,FALSE,FALSE,null,null,null,null,0.5,,,,,,,,FALSE,Namor,DPS,Domination,Birnin T'Challa,5,FALSE,xbox
+11/13/2025 1:56 PM,4.5,FALSE,TRUE,null,null,null,null,7.25,,,,,,,,FALSE,Thing,Tank,Convoy,Yggdrasill Path,9,TRUE,xbox
+11/13/2025 6:02 PM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,4,FALSE,xbox
+11/13/2025 6:09 PM,4.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,"Luna,Namor",Strategist,Convoy,Midtown,7,FALSE,xbox
+11/14/2025 1:05 AM,4.5,FALSE,FALSE,null,null,null,null,1.88,,,,,,,,FALSE,"Thing,Peni",Tank,Convergence,Central Park,8,FALSE,xbox
+11/14/2025 1:23 AM,4.5,FALSE,TRUE,null,null,null,null,10.67,,,,,,,,FALSE,Namor,DPS,Domination,Hell's Heaven,12,TRUE,xbox
+11/14/2025 1:59 AM,4.5,FALSE,TRUE,null,null,null,null,6,,,,,,,,FALSE,Namor,DPS,Convergence,Central Park,5,FALSE,xbox
+11/14/2025 2:08 AM,4.5,FALSE,FALSE,null,null,null,null,1.2,,,,,,,,FALSE,"Peni,Thing",Tank,Convergence,Heart of Heaven,6,FALSE,xbox
+11/14/2025 2:20 AM,4.5,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,"Peni,Thing,Namor",Tank,Domination,Royal Palace,7,FALSE,xbox
+11/14/2025 2:40 AM,4.5,FALSE,FALSE,null,null,null,null,5,,,,,,,,FALSE,Namor,DPS,Domination,Krakoa,13,TRUE,xbox
+11/14/2025 4:56 PM,4.5,FALSE,FALSE,null,null,null,null,5,,,,,,,,FALSE,Namor,DPS,Resource Rumble,Throne of Knull,5,TRUE,xbox
+11/15/2025 3:41 PM,5,FALSE,TRUE,null,null,null,null,21.5,,,,,,,,FALSE,Peni,Tank,Convergence,Shin-Shibuya,8,TRUE,xbox
+11/15/2025 4:04 PM,5,FALSE,FALSE,null,null,null,null,2.25,,,,,,,,FALSE,Peni,Tank,Convergence,Hall of Djalia,10,FALSE,xbox
+11/21/2025 12:17 AM,5,FALSE,TRUE,null,null,null,null,12,,,,,,,,TRUE,Namor,DPS,Domination,Birnin T'Challa,9,TRUE,xbox
+11/21/2025 12:26 AM,5,FALSE,FALSE,null,null,null,null,1.2,,,,,,,,FALSE,Jean,DPS,Domination,Krakoa,6,FALSE,xbox
+11/21/2025 12:42 AM,5,TRUE,TRUE,40,3390,S3,FALSE,22.5,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,11,FALSE,xbox
+11/21/2025 1:14 AM,5,TRUE,TRUE,40,3430,S3,TRUE,8.14,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,18,FALSE,xbox
+11/22/2025 6:46 PM,5,TRUE,FALSE,0,3430,S2,FALSE,6,,,,,,,,FALSE,Luna,Strategist,Domination,Hell's Heaven,11,FALSE,xbox
+11/22/2025 7:57 PM,5,TRUE,TRUE,40,3470,S2,FALSE,13.5,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,14,FALSE,xbox
+11/23/2025 4:20 PM,5,TRUE,TRUE,40,3510,S2,TRUE,6.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Arakko,11,FALSE,xbox
+12/14/2025 10:35 PM,5.5,TRUE,FALSE,-40,3470,S1,FALSE,5.5,,,,,,,,FALSE,CnD,Strategist,Convergence,Heart of Heaven,14,FALSE,xbox
+12/14/2025 10:49 PM,5.5,TRUE,FALSE,-40,3430,S2,FALSE,2.25,,,,,,,,FALSE,CnD,Strategist,Convergence,Central Park,5,FALSE,xbox
+12/27/2025 2:48 PM,5.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Susan,Strategist,Domination,Celestial Husk,7,FALSE,pc
+12/27/2025 3:16 PM,5.5,FALSE,TRUE,null,null,null,null,17.67,,,,,,,,FALSE,CnD,Strategist,Convoy,Spider-Islands,10,TRUE,pc
+12/27/2025 3:43 PM,5.5,FALSE,FALSE,null,null,null,null,10,,,,,,,,FALSE,CnD,Strategist,Convergence,Heart of Heaven,10,FALSE,pc
+12/27/2025 4:30 PM,5.5,FALSE,TRUE,null,null,null,null,17.25,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,14,TRUE,pc
+12/27/2025 5:12 PM,5.5,FALSE,FALSE,null,null,null,null,1.2,,,,,,,,FALSE,"CnD,Peni",Strategist,Convergence,Central Park,5,FALSE,pc
+12/27/2025 5:28 PM,5.5,FALSE,TRUE,null,null,null,null,13.5,,,,,,,,FALSE,Namor,DPS,Domination,Royal Palace,8,TRUE,pc
+12/27/2025 5:37 PM,5.5,FALSE,TRUE,null,null,null,null,20,,,,,,,,FALSE,Luna,Strategist,Convoy,Spider-Islands,5,FALSE,pc
+12/27/2025 5:44 PM,5.5,FALSE,TRUE,null,null,null,null,21,,,,,,,,FALSE,Luna,Strategist,Convergence,Hall of Djalia,4,FALSE,pc
+12/27/2025 6:07 PM,5.5,FALSE,TRUE,null,null,null,null,3.43,,,,,,,,FALSE,Luna,Strategist,Domination,Krakoa,12,FALSE,pc
+12/27/2025 6:16 PM,5.5,FALSE,FALSE,null,null,null,null,2.25,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,5,FALSE,pc
+12/28/2025 2:49 PM,5.5,FALSE,TRUE,null,null,null,null,17,,,,,,,,FALSE,Susan,Strategist,Domination,Royal Palace,7,TRUE,pc
+12/28/2025 2:58 PM,5.5,FALSE,FALSE,null,null,null,null,2.8,,,,,,,,FALSE,"Luna,Susan",Strategist,Convergence,Symbiotic Surface,6,FALSE,pc
+12/28/2025 3:51 PM,5.5,FALSE,TRUE,null,null,null,null,9.67,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,9,TRUE,pc
+12/28/2025 4:03 PM,5.5,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,Namor,DPS,Convergence,Heart of Heaven,9,FALSE,pc
+12/28/2025 4:24 PM,5.5,FALSE,TRUE,null,null,null,null,23,,,,,,,,FALSE,Peni,Tank,Convergence,Shin-Shibuya,10,TRUE,pc
+12/28/2025 4:33 PM,5.5,FALSE,TRUE,null,null,null,null,23,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,5,FALSE,pc
+12/28/2025 4:45 PM,5.5,TRUE,TRUE,40,3390,S3,FALSE,3,,,,,,,,FALSE,"Peni,Strange",Strategist,Convergence,Central Park,6,FALSE,pc
+12/28/2025 11:26 PM,5.5,TRUE,FALSE,-40,3350,S3,FALSE,1.5,,,,,,,,FALSE,"Luna,Peni",Strategist,Convergence,Hall of Djalia,10,FALSE,pc
+12/28/2025 11:43 PM,5.5,TRUE,FALSE,-40,3310,S3,FALSE,2.67,,,,,,,,FALSE,CnD,Strategist,Domination,Krakoa,12,FALSE,pc
+12/29/2025 12:01 AM,5.5,FALSE,TRUE,null,null,null,null,57,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,8,TRUE,pc
+12/29/2025 12:21 AM,5.5,TRUE,TRUE,40,3350,S3,FALSE,4.67,,,,,,,,FALSE,"Luna,Susan",Strategist,Convergence,Symbiotic Surface,15,FALSE,pc
+12/29/2025 5:15 PM,5.5,TRUE,FALSE,-40,3310,S3,FALSE,0.4,,,,,,,,FALSE,"Luna,Susan",Strategist,Convoy,Spider-Islands,9,FALSE,pc
+12/29/2025 5:49 PM,5.5,FALSE,TRUE,null,null,null,null,43,,,,,,,,FALSE,Susan,Strategist,Convoy,Spider-Islands,5,TRUE,pc
+12/29/2025 5:57 PM,5.5,FALSE,TRUE,null,null,null,null,7.5,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,6,FALSE,pc
+12/29/2025 6:15 PM,5.5,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,"Susan,Luna",Strategist,Domination,Hell's Heaven,8,FALSE,pc
+12/29/2025 6:29 PM,5.5,FALSE,TRUE,null,null,null,null,38,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,8,TRUE,pc
+12/29/2025 6:42 PM,5.5,FALSE,FALSE,null,null,null,null,0.8,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,5,FALSE,pc
+12/29/2025 6:45 PM,5.5,FALSE,TRUE,null,null,null,null,12,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,10,TRUE,pc
+12/29/2025 6:51 PM,5.5,FALSE,TRUE,null,null,null,null,7,,,,,,,,FALSE,Susan,Strategist,Resource Rumble,Throne of Knull,4,FALSE,pc
+12/29/2025 7:04 PM,5.5,TRUE,TRUE,40,3350,S3,FALSE,6.5,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,9,FALSE,pc
+12/29/2025 7:37 PM,5.5,TRUE,FALSE,-40,3310,S3,FALSE,3.38,,,,,,,,FALSE,"Peni,Susan",Tank,Convoy,Midtown,17,FALSE,pc
+12/29/2025 7:53 PM,5.5,FALSE,TRUE,null,null,null,null,15,,,,,,,,FALSE,Peni,Tank,Convergence,Symbiotic Surface,9,TRUE,pc
+12/29/2025 8:06 PM,5.5,FALSE,TRUE,null,null,null,null,3.71,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,11,FALSE,pc
+12/31/2025 12:43 PM,5.5,FALSE,TRUE,null,null,null,null,13.8,,,,,,,,FALSE,Susan,Strategist,Domination,Birnin T'Challa,12,TRUE,pc
+12/31/2025 1:25 PM,5.5,FALSE,FALSE,null,null,null,null,5.12,,,,,,,,FALSE,Susan,Strategist,Domination,Celestial Husk,12,FALSE,pc
+12/31/2025 1:36 PM,5.5,FALSE,TRUE,null,null,null,null,14,,,,,,,,FALSE,Peni,Tank,Convergence,Heart of Heaven,10,FALSE,pc
+12/31/2025 1:53 PM,5.5,TRUE,FALSE,0,3310,S3,FALSE,2,,,,,,,,FALSE,"Susan,Luna,Peni",Strategist,Convergence,Symbiotic Surface,9,FALSE,pc
+12/31/2025 2:48 PM,5.5,TRUE,TRUE,40,3350,S3,FALSE,4.67,,,,,,,,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,13,FALSE,pc
+12/31/2025 3:39 PM,5.5,TRUE,FALSE,-40,3310,S3,FALSE,3.62,,,,,,,,FALSE,"Luna,Susan",Strategist,Convoy,Yggdrasill Path,22,FALSE,pc
+12/31/2025 3:55 PM,5.5,TRUE,TRUE,40,3350,S3,FALSE,7.33,,,,,,,,FALSE,Peni,Tank,Domination,Celestial Husk,6,FALSE,pc
+12/31/2025 5:03 PM,5.5,FALSE,TRUE,null,null,null,null,17,,,,,,,,FALSE,Namor,DPS,Convergence,Shin-Shibuya,7,FALSE,pc
+01/01/2026 5:01 PM,5.5,TRUE,TRUE,28,3378,S3,FALSE,8.6,,,,,,,,FALSE,"Peni,Namor",Tank,Convergence,Central Park,13,FALSE,pc
+01/01/2026 5:16 PM,5.5,TRUE,FALSE,-21,3358,S3,FALSE,3.6,,,,,,,,FALSE,"Luna,Peni",Strategist,Convergence,Heart of Heaven,8,FALSE,pc
+01/01/2026 5:27 PM,5.5,TRUE,TRUE,30,3388,S3,FALSE,13,,,,,,,,FALSE,Peni,Tank,Domination,Hell's Heaven,7,FALSE,pc
+01/08/2026 10:37 PM,5.5,FALSE,TRUE,null,null,null,null,32,,,,,,,,FALSE,Luna,Strategist,Convoy,Spider-Islands,6,TRUE,pc
+01/08/2026 10:47 PM,5.5,FALSE,FALSE,null,null,null,null,1.83,,,,,,,,FALSE,Luna,Strategist,Convoy,Arakko,8,FALSE,pc
+01/08/2026 10:55 PM,5.5,FALSE,TRUE,null,null,null,null,37,,,,,,,,FALSE,Peni,Tank,Convergence,Symbiotic Surface,5,TRUE,pc
+01/08/2026 11:05 PM,5.5,FALSE,TRUE,null,null,null,null,16,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,8,FALSE,pc
+01/16/2026 1:00 AM,5.5,FALSE,TRUE,null,null,null,null,30,,,,,,,,FALSE,Susan,Strategist,Convoy,Midtown,5,FALSE,pc
+01/16/2026 1:07 AM,5.5,FALSE,FALSE,null,null,null,null,4.5,,,,,,,,FALSE,Peni,Tank,Convoy,Yggdrasill Path,5,FALSE,pc
+01/16/2026 1:30 AM,5.5,FALSE,TRUE,null,null,null,null,36,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,4,TRUE,pc
+01/16/2026 1:38 AM,5.5,FALSE,FALSE,null,null,null,null,0,,,,,,,,FALSE,Strange,Tank,Convoy,Spider-Islands,5,FALSE,pc
+01/16/2026 1:51 AM,5.5,FALSE,TRUE,null,null,null,null,9.33,,,,,,,,FALSE,Magneto,Tank,Domination,Celestial Husk,10,TRUE,pc
+01/16/2026 11:17 PM,6,FALSE,TRUE,null,null,null,null,23,,,,,,,,FALSE,Peni,Tank,Domination,Krakoa,7,TRUE,pc
+01/21/2026 7:37 PM,6,FALSE,TRUE,null,null,null,null,28,,,,,,,,FALSE,Namor,DPS,Convoy,Midtown,6,TRUE,pc
+01/21/2026 7:49 PM,6,FALSE,FALSE,null,null,null,null,2,,,,,,,,FALSE,"Susan,Namor",Strategist,Convoy,Arakko,5,FALSE,pc
+01/21/2026 7:56 PM,6,FALSE,TRUE,null,null,null,null,42,,,,,,,,FALSE,Peni,Tank,Convergence,Heart of Heaven,5,TRUE,pc
+01/24/2026 7:00 PM,6,FALSE,FALSE,null,null,null,null,1,,,,,,,,FALSE,"Namor,Peni",DPS,Convoy,Spider-Islands,5,FALSE,pc
+01/24/2026 7:10 PM,6,FALSE,FALSE,null,null,null,null,5.25,,,,,,,,FALSE,Susan,Strategist,Convergence,Hall of Djalia,6,FALSE,pc
+01/25/2026 12:25 PM,6,TRUE,FALSE,-23,3066,B3,FALSE,6.38,,,,,,,,FALSE,Susan,Strategist,Convoy,Spider-Islands,19,FALSE,pc
+01/25/2026 12:32 PM,6,TRUE,FALSE,-1,3065,B3,FALSE,0.5,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,4,FALSE,pc
+01/25/2026 12:51 PM,6,TRUE,FALSE,0,3065,B3,FALSE,1.36,,,,,,,,FALSE,"Namor,Susan",DPS,Convergence,Central Park,14,FALSE,pc
+02/06/2026 8:37 PM,6,TRUE,TRUE,34,3099,B3,FALSE,24.5,,,,,,,,FALSE,Susan,Strategist,Domination,Hall of Djalia,12,FALSE,pc
+02/06/2026 8:55 PM,6,TRUE,TRUE,24,3124,B2,TRUE,10.67,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,12,FALSE,pc
+02/07/2026 2:17 PM,6,TRUE,FALSE,-20,3105,B2,FALSE,1.4,,,,,,,,FALSE,Susan,Strategist,Domination,Celestial Husk,8,FALSE,pc
+02/07/2026 6:55 PM,6,TRUE,TRUE,29,3134,B2,FALSE,11.25,,,,,,,,FALSE,Susan,Strategist,Domination,Hell's Heaven,14,FALSE,pc
+02/08/2026 4:24 PM,6,TRUE,TRUE,31,3166,B2,FALSE,14,,,,,,,,FALSE,Susan,Strategist,Convergence,Central Park,6,FALSE,pc
+02/14/2026 2:02 AM,6.5,TRUE,FALSE,-14,3153,B2,FALSE,2.67,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,6,FALSE,pc
+02/14/2026 2:16 AM,6.5,TRUE,FALSE,-22,3131,B2,FALSE,3,,,,,,,,FALSE,"Luna,Punisher,Susan",Strategist,Convoy,Spider-Islands,8,FALSE,pc
+02/15/2026 12:40 PM,6.5,TRUE,TRUE,26,3157,B2,FALSE,30,,,,,,,,FALSE,Susan,Strategist,Convoy,Spider-Islands,8,FALSE,pc
+02/16/2026 1:43 AM,6.5,TRUE,FALSE,-20,3138,B2,FALSE,2.14,,,,,,,,FALSE,Namor,DPS,Convoy,Arakko,12,FALSE,pc
+02/16/2026 2:00 AM,6.5,TRUE,TRUE,40,3178,B2,FALSE,15,,,,,,,,FALSE,Susan,Strategist,Domination,Krakoa,7,FALSE,pc
+02/16/2026 2:34 AM,6.5,TRUE,FALSE,0,3178,B2,FALSE,2.75,,,,,,,,FALSE,Susan,Strategist,Convoy,Arakko,12,FALSE,pc
+03/18/2026 12:04 AM,6.5,TRUE,FALSE,-23,3308,S3,FALSE,3.36,29,14,18,"12,492","36,753","6,175",19,FALSE,"Peni,Susan",Strategist,Convoy,Yggdrasill Path,20,FALSE,pc
+03/18/2026 10:20 PM,6.5,TRUE,FALSE,0,3308,S3,FALSE,4,14,9,22,"6,110","11,172","18,593",39.1,FALSE,Susan,Strategist,Domination,Krakoa,14,FALSE,pc
+03/18/2026 10:30 PM,6.5,FALSE,TRUE,null,null,null,null,21,12,1,9,"3,202","2,537","4,760",32.5,FALSE,Susan,Strategist,Domination,Celestial Husk,5,FALSE,pc
+03/18/2026 10:44 PM,6.5,TRUE,FALSE,-40,3220,S3,FALSE,3.8,10,5,9,"6,793","9,328","11,786",48.4,FALSE,Peni,Tank,Convoy,Spider-Islands,10,FALSE,pc
+03/24/2026 9:09 PM,7,TRUE,FALSE,-40,3010,B3,FALSE,6.4,13,5,19,"9,862","15,244","19,643",43.4,FALSE,Susan,Strategist,Convoy,Midtown,14,FALSE,pc
+03/24/2026 9:46 PM,7,TRUE,TRUE,40,3050,B3,FALSE,30,14,0,16,"1,906","3,218","4,367",34.1,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,5,FALSE,pc
+03/24/2026 9:56 PM,7,FALSE,TRUE,null,null,null,null,10,10,0,0,3050,7697,0,39.1,FALSE,Hulk,Tank,Convergence,Hall of Djalia,5,FALSE,pc
+03/24/2026 11:25 PM,7,TRUE,FALSE,-40,3010,B3,FALSE,1.88,5,8,10,"5,556","4,969","4,605",40.9,FALSE,Susan,Strategist,Domination,Krakoa,9,FALSE,pc
+03/24/2026 11:45 PM,7,TRUE,TRUE,40,3050,B3,FALSE,4.25,17,8,17,"8,437","26,915","14,765",26.2,FALSE,"Susan,Peni",Strategist,Convoy,Midtown,15,FALSE,pc
+03/25/2026 10:48 PM,7,TRUE,TRUE,40,3090,B3,FALSE,16,20,3,28,"7,510","11,050","19,411",44.2,FALSE,Susan,Strategist,Convoy,Museum of Contemplation,11,FALSE,pc
+03/25/2026 11:06 PM,7,TRUE,FALSE,-40,3050,B3,FALSE,1.22,8,9,3,"6,571","12,534","1,990",31.7,FALSE,"Namor,Peni,Susan",DPS,Domination,Hell's Heaven,11,FALSE,pc
+03/26/2026 12:11 AM,7,TRUE,FALSE,0,3050,B3,FALSE,0.67,1,3,1,"1,474","1,734","1,823",22.3,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,5,FALSE,pc
+03/26/2026 12:43 AM,7,TRUE,TRUE,40,3090,B3,FALSE,7.08,37,12,48,"21,416","28,699","36,178",44.8,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,24,FALSE,pc
+03/27/2026 9:18 PM,7,TRUE,FALSE,-40,3050,B3,FALSE,7,12,4,16,"6,397","10,236","14,760",42.4,FALSE,Susan,Strategist,Domination,Krakoa,12,FALSE,pc
+03/27/2026 9:32 PM,7,TRUE,FALSE,-40,3010,B3,FALSE,2.71,9,7,10,"4,926","10,245","11,733",45.1,FALSE,Susan,Strategist,Convoy,Museum of Contemplation,9,FALSE,pc
+03/27/2026 9:56 PM,7,FALSE,TRUE,null,null,null,null,11.5,21,2,2,7724,13540,0,44.4,TRUE,Hulk,Tank,Convergence,Central Park,10,TRUE,pc
+03/27/2026 10:17 PM,7,TRUE,FALSE,-10,3000,B3,FALSE,4.25,7,4,10,5238,12633,2617,17.3,FALSE,Peni,Strategist,Convergence,Central Park,5,FALSE,pc
+03/27/2026 10:26 PM,7,TRUE,TRUE,35,3110,B2,TRUE,23,9,0,14,2037,3608,7139,46.1,FALSE,Susan,Strategist,Domination,Celestial Husk,6,FALSE,pc
+03/28/2026 9:04 PM,7,TRUE,TRUE,36,3146,B2,FALSE,22.5,19,2,26,6825,11913,19370,44.3,FALSE,Susan,Strategist,Convoy,Yggdrasill Path,12,FALSE,pc
+03/30/2026 9:27 PM,7,TRUE,TRUE,36,3183,B2,FALSE,11.38,35,8,56,15924,20437,53494,49.1,FALSE,Susan,Strategist,Convergence,Shin-Shibuya,23,FALSE,pc
+03/17/2026 11:35 PM,6.5,TRUE,TRUE,21,3331,S3,FALSE,6,5,3,13,"5,584","3,364","9,026",38.7,FALSE,Luna,Strategist,Convergence,Hall of Djalia,8,FALSE,pc
+03/17/2026 11:19 PM,6.5,TRUE,FALSE,-24,3309,S3,FALSE,4.44,11,9,29,"7,645","16,204","27,232",42,FALSE,Susan,Strategist,Convergence,Heart of Heaven,16,FALSE,pc
+03/17/2026 10:57 PM,6.5,TRUE,TRUE,23,3333,S3,FALSE,7.75,12,4,19,"5,707","8,526","16,819",39,FALSE,Susan,Strategist,Convoy,Midtown,12,FALSE,pc
+03/17/2026 10:27 PM,6.5,TRUE,FALSE,-21,3309,S3,FALSE,5,7,3,8,"4,152","5,438","7,277",46.2,FALSE,Susan,Strategist,Convoy,Arakko,5,FALSE,pc
+03/17/2026 9:46 PM,6.5,TRUE,TRUE,28,3330,S3,FALSE,6.5,7,2,6,"2,094","4,192","4,356",48.1,FALSE,Susan,Strategist,Convergence,Central Park,4,FALSE,pc
+03/17/2026 9:11 PM,6.5,FALSE,TRUE,null,null,null,null,30,18,1,12,"5,443","6,932",875,21.1,FALSE,Peni,Tank,Domination,Royal Palace,7,TRUE,pc
+03/17/2026 9:00 PM,6.5,TRUE,FALSE,-14,3302,S3,FALSE,1.25,2,4,3,"1,730","4,640","4,933",33.7,FALSE,"Susan,Namor",Strategist,Domination,Birnin T'Challa,6,FALSE,pc
+03/17/2026 8:51 PM,6.5,TRUE,FALSE,0,3315,S3,FALSE,1.67,5,6,5,"4,116","6,216","7,776",55.6,FALSE,Susan,Strategist,Convoy,Museum of Contemplation,5,FALSE,pc
+,,,,,,,,,,,,"1,029/Min","1,554/Min","1,944/Min",,,,,,,,,
