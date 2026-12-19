@@ -13,7 +13,7 @@ Does the time of day influence overall win rates and competitive rank progressio
 
 ## Data
 
-The dataset contains 516 matches collected using Tracker.gg.
+The dataset contains 560 matches collected using Tracker.gg.
 
 Matches are categorized into four time periods:
 - Morning
